@@ -1,0 +1,32 @@
+-- Create loan_application_mst table
+CREATE TABLE IF NOT EXISTS `loan_application_mst` (
+  `id` int(11) NOT NULL AUTO_INCREMENT,
+  `loan_type` varchar(50) DEFAULT NULL,
+  `name` varchar(255) DEFAULT NULL,
+  `email` varchar(255) DEFAULT NULL,
+  `mobile` varchar(12) DEFAULT NULL,
+  `pan_no` varchar(20) DEFAULT NULL,
+  `aadhar_no` varchar(20) DEFAULT NULL,
+  `dob` date DEFAULT NULL,
+  `gender` varchar(20) DEFAULT NULL,
+  `marital_status` varchar(20) DEFAULT NULL,
+  `qualification` varchar(255) DEFAULT NULL,
+  `occupation` varchar(255) DEFAULT NULL,
+  `company_name` varchar(255) DEFAULT NULL,
+  `monthly_income` decimal(15,2) DEFAULT NULL,
+  `loan_amount` decimal(15,2) DEFAULT NULL,
+  `state` int(11) DEFAULT NULL,
+  `city` int(11) DEFAULT NULL,
+  `pin_code` varchar(6) DEFAULT NULL,
+  `address` text DEFAULT NULL,
+  `pan_card` varchar(255) DEFAULT NULL,
+  `aadhar_card` varchar(255) DEFAULT NULL,
+  `salary_slip` varchar(255) DEFAULT NULL,
+  `bank_statement` varchar(255) DEFAULT NULL,
+  `application_date` datetime DEFAULT NULL,
+  PRIMARY KEY (`id`),
+  KEY `idx_state` (`state`),
+  KEY `idx_city` (`city`),
+  KEY `idx_application_date` (`application_date`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+

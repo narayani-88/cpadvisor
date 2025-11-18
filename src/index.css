@@ -1,0 +1,45 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+/* Ensure proper styling inheritance from existing CSS */
+.body {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Required class for form validation */
+.required::after {
+  content: " *";
+  color: red;
+}
+
+/* Animation delays */
+[data-appear-animation-delay="100"] {
+  animation-delay: 0.1s;
+}
+
+[data-appear-animation-delay="200"] {
+  animation-delay: 0.2s;
+}
+
+[data-appear-animation-delay="300"] {
+  animation-delay: 0.3s;
+}
+
+[data-appear-animation-delay="400"] {
+  animation-delay: 0.4s;
+}
+
+[data-appear-animation-delay="500"] {
+  animation-delay: 0.5s;
+}

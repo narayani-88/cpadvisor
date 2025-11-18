@@ -1,0 +1,183 @@
+/* Custom styles for React app */
+.App {
+  text-align: left;
+}
+
+/* Image alignment and visibility fixes */
+.card-img-top {
+  object-fit: contain !important;
+  width: 90% !important;
+  margin: 0 auto !important;
+  display: block !important;
+  max-height: 130px !important;
+}
+
+/* Bank partner card images */
+.card .card-img-top {
+  padding: 10px;
+  background: #fff;
+}
+
+/* Header logo - keep original size */
+.header-logo img {
+  height: 55px !important;
+  width: auto !important;
+  max-width: none !important;
+}
+
+/* Footer logo - keep original size */
+#footer img {
+  height: 56px !important;
+  width: auto !important;
+  max-width: none !important;
+}
+
+/* General image fixes - but don't override specific sizes */
+.img-fluid:not(.header-logo img):not(#footer img) {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Ensure proper styling for range inputs */
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  margin: 10px 0;
+  width: 100%;
+}
+
+input[type="range"]:focus {
+  outline: none;
+}
+
+input[type="range"]::-webkit-slider-runnable-track {
+  width: 100%;
+  height: 6px;
+  cursor: pointer;
+  background: #9088d2;
+  border-radius: 10px;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  box-shadow: 2px 2px 5px #b3b3b3, -1px -1px 3px grey;
+  border: 5px solid #ffffff;
+  height: 20px;
+  width: 20px;
+  border-radius: 50%;
+  background: #9088d2;
+  cursor: pointer;
+  margin-top: -6px;
+  -webkit-appearance: none;
+}
+
+input[type="range"]:focus::-webkit-slider-runnable-track {
+  background: #b3b3b3;
+}
+
+input[type="range"]::-moz-range-track {
+  width: 100%;
+  height: 6px;
+  cursor: pointer;
+  background: #9088d2;
+  border-color: transparent;
+  border-width: 16px 0;
+  color: transparent;
+  border-radius: 10px;
+}
+
+input[type="range"]::-moz-range-thumb {
+  box-shadow: 2px 2px 5px #b3b3b3, -1px -1px 3px grey;
+  border: 5px solid #ffffff;
+  height: 20px;
+  width: 20px;
+  border-radius: 50%;
+  background: #9088d2;
+  cursor: pointer;
+  margin-top: -6px;
+}
+
+/* Chart container styling */
+.pieChart-container {
+  max-width: 355px;
+  margin: 0 auto;
+}
+
+/* Loan details styling */
+.loan-details {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.chart-details {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+/* Custom button styles */
+.btn-arrow-effect-1 {
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.btn-arrow-effect-1:hover {
+  transform: translateY(-2px);
+}
+
+/* Animation classes */
+.appear-animation {
+  opacity: 0;
+  animation: fadeInUp 0.8s ease forwards;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .loan-details {
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .chart-details {
+    align-items: center;
+  }
+}
+
+/* Form styling */
+.form-control:focus {
+  border-color: #9088d2;
+  box-shadow: 0 0 0 0.2rem rgba(144, 136, 210, 0.25);
+}
+
+.btn-primary {
+  background-color: #9088d2;
+  border-color: #9088d2;
+}
+
+.btn-primary:hover {
+  background-color: #7a6fc7;
+  border-color: #7a6fc7;
+}
+
+.btn-secondary {
+  background-color: #e7874a;
+  border-color: #e7874a;
+}
+
+.btn-secondary:hover {
+  background-color: #d4763a;
+  border-color: #d4763a;
+}
